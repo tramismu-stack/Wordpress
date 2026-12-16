@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<?php get_header() ?>
 <html <?php language_attributes(); ?>>
 
 <head>
@@ -21,6 +21,5 @@
     <?php else : ?>
         <p>No hay entradas.</p>
     <?php endif; ?>
-</body>
 
-</html>
+<?php get_footer(); ?>
