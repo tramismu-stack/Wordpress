@@ -12,16 +12,10 @@
 
     <?php if (have_posts()): ?>
         <?php while (have_posts()):  the_post(); ?>
-            <article <?php post_class(); ?>>
-                <h2><a href="<?php the_permalink(); ?>">
-                        <?php the_title(); ?>
-                    </a></h2>
-                <p><?php the_author_link(); ?></p>
-                <?php the_content(); ?>
-            </article>
+          <?php get_template_part('template-parts/content'); ?>
         <?php endwhile; ?>
     <?php else : ?>
-        <p>No hay entradas.</p>
+        <?php get_template_part('template-parts/content','none'); ?>
     <?php endif; ?>
 
     <?php get_footer(); ?>
