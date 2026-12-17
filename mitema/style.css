@@ -40,3 +40,21 @@ body {
     border-top: 1px solid #e2e8f0;
     color: #64748b;
 }
+
+.site-nav ul {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.widget {
+    margin-top: 2rem;
+}
+
+.nav-links{
+    display: flex;
+    gap: .5rem;
+    margin: 2rem 0;
+}
