@@ -3,6 +3,9 @@
 ?>
 <article <?php post_class(); ?>>
     <?php the_post_thumbnail('medium'); ?>
+    <?php if (is_sticky()): ?>
+        <span class="destacada">Destacada</span>
+    <?php endif; ?>
     <h2><a href="<?php the_permalink(); ?>">
             <?php the_title(); ?>
         </a></h2>
