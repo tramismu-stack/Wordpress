@@ -25,4 +25,4 @@
             ?>
         </nav>
     </header>
-    <main class="site-main"></main>
+    <main class="site-main">
