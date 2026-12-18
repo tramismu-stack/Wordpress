@@ -1,9 +1,11 @@
 </main>
 
+<?php get_sidebar(); ?>
+
 <footer class="site-footer">
     <p><?php bloginfo('name'); ?> · Hecho en WordPress</p>
-    <?php 
-    wp_nav_menu( array(
+    <?php
+    wp_nav_menu(array(
         'theme_location' => 'pie',
         'container' => 'nav',
         'depth' => 1,
@@ -11,7 +13,8 @@
     ));
     ?>
 </footer>
-
-<?php wp_footer(); ?>    
+</div>
+<?php wp_footer(); ?>
 </body>
-</html> 
+
+</html>
