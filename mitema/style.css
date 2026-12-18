@@ -15,7 +15,10 @@ html {
     box-sizing: border-box;
     font-size: 62.5%;
 }
-*, *::before, *::after {
+
+*,
+*::before,
+*::after {
     box-sizing: inherit;
 }
 
@@ -34,7 +37,8 @@ body {
     color: #1e293b;
     background-color: var(--fondo);
 }
-img{
+
+img {
     max-width: 100%;
     height: auto;
 }
@@ -46,16 +50,33 @@ img{
     display: grid;
     gap: 1.6rem;
 }
-.pagina > * {
+
+.pagina>* {
     padding: 1.6rem;
     border-radius: 6px;
 }
 
-.site-header{background-color: var(--azul); color: white; }
-.site-nav { background-color: var(--oscuro);}
-.site-main { background-color: white; }
-.site-sidebar {background-color: var(--amarillo);}
-.site-footer {background-color: var(--oscuro); color: white; }
+.site-header {
+    background-color: var(--azul);
+    color: white;
+}
+
+.site-nav {
+    background-color: var(--oscuro);
+}
+
+.site-main {
+    background-color: white;
+}
+
+.site-sidebar {
+    background-color: var(--amarillo);
+}
+
+.site-footer {
+    background-color: var(--oscuro);
+    color: white;
+}
 
 .site-nav ul,
 .site-footer ul {
@@ -70,7 +91,7 @@ img{
 .site-header a,
 .site-nav a,
 .site-footer a {
-    color:white;
+    color: white;
     font-weight: bold;
     text-decoration: none;
 }
@@ -87,22 +108,36 @@ img{
 .nav-links {
     display: flex;
     gap: .8rem;
-    margin: 2.4rem 0; 
+    margin: 2.4rem 0;
 }
 
-.site-header  { grid-area: cab; }
-.site-nav     { grid-area: menu; }
-.site-main    { grid-area: contenido; }
-.site-sidebar { grid-area: lateral; }
-.site-footer  { grid-area: pie; }
+.site-header {
+    grid-area: cab;
+}
+
+.site-nav {
+    grid-area: menu;
+}
+
+.site-main {
+    grid-area: contenido;
+}
+
+.site-sidebar {
+    grid-area: lateral;
+}
+
+.site-footer {
+    grid-area: pie;
+}
 
 .pagina {
     grid-template-areas:
-    "cab"
-    "menu"
-    "contenido"
-    "lateral"
-    "pie";
+        "cab"
+        "menu"
+        "contenido"
+        "lateral"
+        "pie";
 }
 
 
@@ -111,9 +146,19 @@ img{
     .pagina {
         grid-template-columns: 3fr 1fr;
         grid-template-areas:
-        "cab cab"
-        "menu menu"
-        "contenido lateral"
-        "pie pie";
+            "cab cab"
+            "menu menu"
+            "contenido lateral"
+            "pie pie";
+    }
+}
+
+@media (min-width: 1110px) {
+    .pagina {
+        grid-template-columns: 1fr 3fr;
+        grid-template-areas:
+            "cab cab"
+            " lateral contenido "
+            "pie pie";
     }
 }
