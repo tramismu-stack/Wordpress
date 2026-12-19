@@ -27,4 +27,4 @@
         ));
         ?>
     </nav>
-    <main class="site-main">++
+    <main class="site-main">

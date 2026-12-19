@@ -52,3 +52,15 @@ function mitema_widgets()
     ));
 }
 add_action('widgets_init', 'mitema_widgets');
+
+function mitema_excerpt_length($length)
+{
+    return 25;
+}
+add_filter('excerpt_length', 'mitema_excerpt_length');
+
+function mitema_excerpt_more($more)
+{
+    return '...';
+}
+add_filter('excerpt_more', 'mitema_excerpt_more');

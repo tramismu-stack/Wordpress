@@ -30,6 +30,7 @@ services:
     volumes:
       - wp_data:/var/www/html
       - ./mitema:/var/www/html/wp-content/themes/mitema
+      - ./curso-libros:/var/www/html/wp-content/plugins/curso-libros
 
   phpmyadmin:
     image: phpmyadmin
@@ -56,6 +57,7 @@ services:
     volumes:
       - wp_data:/var/www/html
       - ./mitema:/var/www/html/wp-content/themes/mitema
+      - ./curso-libros:/var/www/html/wp-content/plugins/curso-libros
       - ./datos:/datos 
 
 volumes:

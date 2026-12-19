@@ -12,7 +12,11 @@
     <p class="entry-meta">
         <?php echo get_the_date(); ?> ·
         <?php the_author(); ?> ·
-        <?php the_category(','); ?>
+        <?php if ('libro' === get_post_type()): ?>
+            <?php the_terms(get_the_ID(), 'genero'); ?>
+        <?php else: ?>
+            <?php the_category(', '); ?>
+        <?php endif; ?>
     </p>
     <?php the_excerpt(); ?>
 </article>

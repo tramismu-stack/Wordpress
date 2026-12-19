@@ -26,7 +26,7 @@ html {
     --oscuro: #1f2a36;
     --azul: #2b4c7e;
     --amarillo: #f4d35e;
-    --fondo: #eef1f5
+    --fondo: #eef1f5;
 }
 
 body {
@@ -158,7 +158,8 @@ img {
         grid-template-columns: 1fr 3fr;
         grid-template-areas:
             "cab cab"
-            " lateral contenido "
+            "menu menu"
+            "lateral contenido "
             "pie pie";
     }
 }
